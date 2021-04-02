@@ -1,1 +1,1 @@
-Copyright © 2021 impact.moe [Documentation terms of use](https://github.com/impact-moe/impact-api/blob/master/LICENSE).
+[Home](https://github.com/impact-moe/impact-api/wiki/home) | Copyright © 2021 impact.moe | [Documentation terms of use](https://github.com/impact-moe/impact-api/blob/master/LICENSE).
