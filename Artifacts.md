@@ -1,0 +1,1 @@
+An API query to https://impact.moe/api/artifacts/ will retrieve data for every available artifact in our database.
