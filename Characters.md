@@ -2,7 +2,8 @@
 
 An API query to <https://impact.moe/api/characters/> will retrieve data on all characters in our database. To get data on a single character, pass a character's name. For example, to query data for `Amber`, make a query at <https://impact.moe/api/characters/amber>. For the last 4 data fields, if you want to replace the default `null` with its respective data, you can pass an `expand` parameter. Learn more about `expand` on the [Usage](https://github.com/impact-moe/impact-api/wiki/Usage#expansion) page 
 
-## List of available characters
+## List of characters
+### Playable characters
 * [albedo](https://impact.moe/api/characters/albedo)
 * [amber](https://impact.moe/api/characters/amber)
 * [barbara](https://impact.moe/api/characters/barbara)
@@ -22,7 +23,6 @@ An API query to <https://impact.moe/api/characters/> will retrieve data on all c
 * [mona](https://impact.moe/api/characters/mona)
 * [ningguang](https://impact.moe/api/characters/ningguang)
 * [noelle](https://impact.moe/api/characters/noelle)
-* [paimon](https://impact.moe/api/characters/paimon)
 * [qiqi](https://impact.moe/api/characters/qiqi)
 * [razor](https://impact.moe/api/characters/razor)
 * [rosaria](https://impact.moe/api/characters/rosaria)
@@ -37,6 +37,18 @@ An API query to <https://impact.moe/api/characters/> will retrieve data on all c
 * [xinyan](https://impact.moe/api/characters/xinyan)
 * [yanfei](https://impact.moe/api/characters/yanfei)
 * [zhongli](https://impact.moe/api/characters/zhongli)
+
+### Unplayable/Future/Rumored characters
+* [ayaka](https://impact.moe/api/characters/ayaka)
+* [dansleif](https://impact.moe/api/characters/dainsleif)
+* [eula](https://impact.moe/api/characters/eula)
+* [kazuha](https://impact.moe/api/characters/kazuha)
+* [mimi](https://impact.moe/api/characters/mimi)
+* [paimon](https://impact.moe/api/characters/paimon)
+* [sayu](https://impact.moe/api/characters/sayu)
+* [shenli](https://impact.moe/api/characters/shenli)
+* [yaoyao](https://impact.moe/api/characters/yaoyao)
+* [yunjin](https://impact.moe/api/characters/yunjin)
 
 ## Data member details
 
