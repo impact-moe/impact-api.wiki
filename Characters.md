@@ -3,40 +3,40 @@
 An API query to <https://impact.moe/api/characters/> will retrieve data on all characters in our database. To get data on a single character, pass a character's name. For example, to query data for `Amber`, make a query at <https://impact.moe/api/characters/amber>
 
 ## List of available characters
-* albedo
-* amber
-* barbara
-* beidou
-* bennett
-* chongyun
-* diluc
-* diona
-* fischl
-* ganyu
-* hu-tao
-* jean
-* kaeya
-* keqing
-* klee
-* lisa
-* mona
-* ningguang
-* noelle
-* paimon
-* qiqi
-* razor
-* rosaria
-* sucrose
-* tartaglia
-* traveler-anemo
-* traveler-geo
-* venti
-* xiangling
-* xiao
-* xingqiu
-* xinyan
-* yanfei
-* zhongli
+* [albedo](https://impact.moe/api/characters/albedo)
+* [amber](https://impact.moe/api/characters/amber)
+* [barbara](https://impact.moe/api/characters/barbara)
+* [beidou](https://impact.moe/api/characters/beidou)
+* [bennett](https://impact.moe/api/characters/bennett)
+* [chongyun](https://impact.moe/api/characters/chongyun)
+* [diluc](https://impact.moe/api/characters/diluc)
+* [diona](https://impact.moe/api/characters/diona)
+* [fischl](https://impact.moe/api/characters/fischl)
+* [ganyu](https://impact.moe/api/characters/ganyu)
+* [hu-tao](https://impact.moe/api/characters/hu-tao)
+* [jean](https://impact.moe/api/characters/jean)
+* [kaeya](https://impact.moe/api/characters/kaeya)
+* [keqing](https://impact.moe/api/characters/keqing)
+* [klee](https://impact.moe/api/characters/klee)
+* [lisa](https://impact.moe/api/characters/lisa)
+* [mona](https://impact.moe/api/characters/mona)
+* [ningguang](https://impact.moe/api/characters/ningguang)
+* [noelle](https://impact.moe/api/characters/noelle)
+* [paimon](https://impact.moe/api/characters/paimon)
+* [qiqi](https://impact.moe/api/characters/qiqi)
+* [razor](https://impact.moe/api/characters/razor)
+* [rosaria](https://impact.moe/api/characters/rosaria)
+* [sucrose](https://impact.moe/api/characters/sucrose)
+* [tartaglia](https://impact.moe/api/characters/tartaglia)
+* [traveler-anemo](https://impact.moe/api/characters/traveler-anemo)
+* [traveler-geo](https://impact.moe/api/characters/traveler-geo)
+* [venti](https://impact.moe/api/characters/venti)
+* [xiangling](https://impact.moe/api/characters/xiangling)
+* [xiao](https://impact.moe/api/characters/xiao)
+* [xingqiu](https://impact.moe/api/characters/xingqiu)
+* [xinyan](https://impact.moe/api/characters/xinyan)
+* [yanfei](https://impact.moe/api/characters/yanfei)
+* [zhongli](https://impact.moe/api/characters/zhongli)
 
 ## Data member details
 
