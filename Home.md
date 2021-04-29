@@ -1,4 +1,4 @@
-Welcome to **Impact API Wiki** - an open-source, easy-to-use repository of Genshin Impact data.
+Welcome to **Impact API** - an open-source, easy-to-use repository of Genshin Impact data.
 
 This documentation is the main source of information for developers and users working with (or contributing to) the Impact API. If this is your first time hearing about Impact, we recommend starting with the [impact.moe](https://impact.moe) website.
 
