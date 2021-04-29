@@ -1,4 +1,8 @@
-An API query to <https://impact.moe/api/characters/> will retrieve data on all characters in our database. To get data on a single character, pass a character's name. For example, to query data for `Amber`, make a query at <https://impact.moe/api/characters/amber>. For the last 4 data fields, if you want to replace the default `null` with its respective data, you can pass an `expand` parameter. Learn more about `expand` on the [Usage](https://github.com/impact-moe/impact-api/wiki/Usage#expansion) page 
+An API query to <https://impact.moe/api/characters/> will retrieve data on all characters in our database. 
+
+To get data on a single character, pass a character's name. For example, to query data for `Amber`, make a query at <https://impact.moe/api/characters/amber>. 
+
+For the last 4 data fields, if you want to replace the default `null` with its respective data, you can pass an `expand` parameter. Learn more about `expand` on the [Usage](https://github.com/impact-moe/impact-api/wiki/Usage#expansion) page 
 
 ## List of characters
 ### Playable characters
