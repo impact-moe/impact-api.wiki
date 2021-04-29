@@ -1,4 +1,3 @@
-# Getting started
 You can access our public API at the root endpoint: `https://impact.moe/api`. The endpoint will return a JSON object with the data you request. See below to find usage examples.
 
 We have data on [`characters`](https://github.com/impact-moe/impact-api/wiki/Characters), [`weapons`](https://github.com/impact-moe/impact-api/wiki/Weapons), and [`artifacts`](https://github.com/impact-moe/impact-api/wiki/Artifacts)
