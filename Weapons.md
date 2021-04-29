@@ -1,0 +1,1 @@
+An API query to https://impact.moe/api/weapons/ will retrieve data for every available weapon in our database.
